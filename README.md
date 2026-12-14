@@ -19,7 +19,7 @@ Passionate about programming, staying adaptable across different domains. Beyond
 > ⛩️ Tooi michi no rimo ippo kara hajimaru / A long journey begins with a single step.
 
 ![C#](https://custom-icon-badges.demolab.com/badge/CSharp-EC4899?logo=cshrp&logoColor=white&style=flat-square)
-![React](https://custom-icon-badges.demolab.com/badge/React-20232A?logo=react&logoColor=61DAFB&style=flat-square)
+![Zig](https://custom-icon-badges.demolab.com/badge/Zig-F7A41D?logo=zig&logoColor=white&style=flat-square)
 ![Coffee](https://custom-icon-badges.demolab.com/badge/Coffee-F3F4F6?logo=lucide-coffee&logoColor=white&style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white&style=flat-square)
 ![Redis](https://img.shields.io/badge/Redis-E03C31?style=flat-square&logo=redis&logoColor=white)
@@ -33,6 +33,7 @@ Passionate about programming, staying adaptable across different domains. Beyond
 ![Nomad](https://img.shields.io/badge/Nomad-262626?logo=hashicorp&logoColor=white&style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white&style=flat-square)
 ![RabbitMQ](https://custom-icon-badges.demolab.com/badge/RabbitMQ-FF6600?logo=rabbitmq&logoColor=white&style=flat-square)
+![React](https://custom-icon-badges.demolab.com/badge/React-20232A?logo=react&logoColor=61DAFB&style=flat-square)
 <!-- <p align="left">
   <img src="https://github-readme-stats.vercel.app/api?username=dhimasarista&show_icons=true&theme=radical" alt="stats" height="150"/>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhimasarista&layout=compact&theme=radical" alt="langs" height="150"/>
