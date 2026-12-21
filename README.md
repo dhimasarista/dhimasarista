@@ -19,7 +19,7 @@ Passionate about programming, staying adaptable across different domains. Beyond
 > ⛩️ Tooi michi no rimo ippo kara hajimaru / A long journey begins with a single step.
 
 ![C#](https://custom-icon-badges.demolab.com/badge/CSharp-EC4899?logo=cshrp&logoColor=white&style=flat-square)
-![Zig](https://custom-icon-badges.demolab.com/badge/Zig-F7A41D?logo=zig&logoColor=white&style=flat-square)
+![NodeJS](https://custom-icon-badges.demolab.com/badge/NodeJS-5FA04E?logo=nodedotjs&logoColor=white&style=flat-square)
 ![Coffee](https://custom-icon-badges.demolab.com/badge/Coffee-F3F4F6?logo=lucide-coffee&logoColor=white&style=flat-square)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?logo=postgresql&logoColor=white&style=flat-square)
 ![Redis](https://img.shields.io/badge/Redis-E03C31?style=flat-square&logo=redis&logoColor=white)
